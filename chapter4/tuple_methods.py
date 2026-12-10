@@ -1,0 +1,7 @@
+a=(1,45,342,3424,False,"Rohan","Shivam")
+print(a)
+no=a.count(45)
+print(no)
+
+#.index return the index of the first occurence of the value 
+print(len(a))
