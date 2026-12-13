@@ -8,6 +8,7 @@
 #pop->removes random elements
 
 #clear
-#s.union(s1S)
+#s.union(s1)
 #s.intersection
 
+#1==1.0 -> True in python programming
